@@ -37,6 +37,12 @@
         'tdb.f3': 'Fichier de configuration généré au premier lancement, logger maison',
         'tdb.f4': 'Génération d’images avec Pillow, tableaux formatés avec tabulate',
         'tdb.embedTitle': 'Niveau 42 · 13 370 XP',
+        'rosbox.private': 'dépôt privé',
+        'rosbox.desc': 'Un client de bureau pour MikroTik RouterOS v7 qui reprend le look et les sensations du Winbox 3 classique de l’époque Windows 95. Écrit en C à partir de zéro : chaque pixel est dessiné à la main, sans bibliothèque de widgets.',
+        'rosbox.f1': 'Parle lui-même le protocole Winbox (TCP 8291) : authentification EC-SRP5 et messages M2 chiffrés',
+        'rosbox.f2': 'Découverte des voisins (MNDP), connexion par adresse MAC et console MAC-Telnet',
+        'rosbox.f3': 'Toute l’arborescence des menus Winbox, fenêtres MDI déplaçables, liste des interfaces en arbre, graphe de trafic en direct et Torch',
+        'rosbox.f4': 'Versions Linux et Windows publiées automatiquement à chaque release',
 
         'other.cdb': 'L’ancêtre de TheDiscordBot : mon premier bot Discord tout-en-un en Python avec disnake (modération, classement, économie…).',
         'other.legacy': 'ancêtre',
