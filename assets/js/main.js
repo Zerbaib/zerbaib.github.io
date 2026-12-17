@@ -14,7 +14,7 @@
         'hero.cta': 'Voir mes projets',
         'nf.role': 'Développeur Python',
         'nf.focus': 'Bots Discord · réseau &amp; serveurs',
-        'hero.stat1': '6+ ans de bots Discord',
+        'hero.stat1': '7+ ans de développement',
         'hero.stat2': 'opérateur sur DN42',
         'hero.stat3': 'France',
 
