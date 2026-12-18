@@ -561,3 +561,10 @@ a.box:hover .box-title::before, a.box:hover .box-title::after { color: var(--acc
 
 /* Let grid children shrink below their content (code blocks scroll instead) */
 .feature-inner > *, .dn42-inner > *, .grid > *, .neofetch > *, .unit > *, .pip-row > *, .contact-item > * { min-width: 0; }
+
+/* Extra monochrome logos and text-only logo chips */
+.logo-rust { --logo: url(../img/logos/rust.svg); }
+.logo-express { --logo: url(../img/logos/express.svg); }
+.logo-wireguard { --logo: url(../img/logos/wireguard.svg); }
+.logo-pterodactyl { --logo: url(../img/logos/pterodactyl.svg); }
+.txt-logo { display: inline-grid; place-items: center; width: 20px; height: 20px; font-size: 8px; font-weight: 700; color: var(--accent); border: 1px solid var(--accent); border-radius: 3px; text-transform: uppercase; }
