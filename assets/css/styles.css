@@ -209,6 +209,7 @@ main { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
 .tag::before { content: "#"; }
 .tag-accent { color: var(--accent); }
 .tag-warn { color: var(--warn); }
+.notice { color: var(--warn); border: 1px dashed var(--warn); padding: 8px 12px; margin: 0 0 12px; font-size: 14px; }
 .tag-ok { color: var(--accent); }
 
 /* ==========================================================

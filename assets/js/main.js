@@ -25,7 +25,10 @@
         'common.repo': 'Voir le dépôt',
         'common.discord': 'Rejoindre le Discord',
 
-        'volta.desc': 'La librairie Python officielle de l’API publique de Volta Music. Un client léger avec une interface claire <code>client.get</code> / <code>post</code> / <code>put</code> / <code>delete</code> pour gérer sa bibliothèque, ses playlists et le catalogue global.',
+        'status.discontinued': 'arrêté',
+        'status.closed': 'fermée',
+        'volta.notice': '⚠ L’application Volta a fermé : son API et cette librairie ne fonctionnent plus. Le code reste en ligne en archive.',
+        'volta.desc': 'C’était la librairie Python officielle de l’API publique de Volta Music : un client léger avec une interface claire <code>client.get</code> / <code>post</code> / <code>put</code> / <code>delete</code> pour gérer sa bibliothèque, ses playlists et le catalogue global.',
         'volta.f1': 'Gestion automatique du token : récupération, rafraîchissement et sauvegarde sur disque',
         'volta.f2': 'Nouvelle tentative silencieuse sur une 401 et thread de rafraîchissement en arrière-plan',
         'volta.f3': 'Exceptions typées (NotFoundError, RateLimitError…)',
@@ -53,7 +56,7 @@
         'mk8.f4': 'Comptes joueurs et une communauté Discord',
         'common.visit': 'Voir le site',
         'other.live': 'en ligne',
-        'other.lg': 'Association loi 1901 fondée par quatre étudiants en informatique pour rendre l’informatique simple et accessible.',
+        'other.lg': 'Association loi 1901 fondée par quatre étudiants en informatique pour rendre l’informatique simple et accessible. L’association a depuis fermé.',
 
         'network.title': 'Réseau &amp; serveurs',
         'network.sub': 'Au-delà du code, je monte et j’administre ma propre infrastructure.',
