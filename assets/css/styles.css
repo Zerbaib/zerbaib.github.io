@@ -445,7 +445,8 @@ a.box:hover .box-title::before, a.box:hover .box-title::after { color: var(--acc
 /* Dark logos need a light chip in dark mode */
 :root[data-theme="dark"] .ls img[src*="bash"],
 :root[data-theme="dark"] .ls img[src*="githubactions"],
-:root[data-theme="dark"] .ls img[src*="raspberrypi"] { background: #fff; border-radius: 3px; padding: 1px; }
+:root[data-theme="dark"] .ls img[src*="raspberrypi"],
+:root[data-theme="dark"] .ls img[src*="django"] { background: #fff; border-radius: 3px; padding: 1px; }
 
 .pip { margin-top: 10px; }
 .pip-row {
@@ -569,3 +570,8 @@ a.box:hover .box-title::before, a.box:hover .box-title::after { color: var(--acc
 .logo-wireguard { --logo: url(../img/logos/wireguard.svg); }
 .logo-pterodactyl { --logo: url(../img/logos/pterodactyl.svg); }
 .txt-logo { display: inline-grid; place-items: center; width: 20px; height: 20px; font-size: 8px; font-weight: 700; color: var(--accent); border: 1px solid var(--accent); border-radius: 3px; text-transform: uppercase; }
+.logo-almalinux { --logo: url(../img/logos/almalinux.svg); }
+.logo-letsencrypt { --logo: url(../img/logos/letsencrypt.svg); }
+.logo-cloudflare { --logo: url(../img/logos/cloudflare.svg); }
+.logo-openmediavault { --logo: url(../img/logos/openmediavault.svg); }
+.logo-jellyfin { --logo: url(../img/logos/jellyfin.svg); }

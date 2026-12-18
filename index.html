@@ -219,10 +219,11 @@
                 <span class="box-title">dn42-bgp.service</span>
                 <div class="dn42-inner">
                     <div class="dn42-text">
-                        <p class="svc"><span class="ok">●</span> dn42-bgp.service — <span data-i18n="dn42.title">I operate my own AS on DN42</span></p>
+                        <p class="svc"><span class="ok">●</span> dn42-bgp.service — <span data-i18n="dn42.title">Liberanet, the AS I co-founded on DN42</span></p>
+                        <p class="svc-kv"><span class="k">AS:</span> AS4242421323 (Liberanet)</p>
                         <p class="svc-kv"><span class="k">Loaded:</span> loaded (/etc/bird/bird.conf; <span class="ok">enabled</span>)</p>
                         <p class="svc-kv"><span class="k">Active:</span> <span class="ok">active (running)</span></p>
-                        <p class="desc" data-i18n="dn42.desc">DN42 is a decentralized network run by enthusiasts that reproduces the technologies of the Internet: BGP, autonomous systems, IP allocations, DNS and a registry. I own an autonomous system on it: I manage my own address space, set up peering sessions with other operators and route traffic with BGP — exactly like an ISP, at home scale.</p>
+                        <p class="desc" data-i18n="dn42.desc">DN42 is a decentralized network run by enthusiasts that reproduces the technologies of the Internet: BGP, autonomous systems, IP allocations, DNS and a registry. I co-founded Liberanet (AS4242421323) there: we manage our own address space, set up peering sessions with other operators and route traffic with BGP — exactly like an ISP, at home scale.</p>
                     </div>
                     <div class="dn42-diagram" aria-hidden="true">
                         <svg viewBox="0 0 260 180" fill="none">
@@ -239,8 +240,8 @@
                                 <rect x="32" y="137" width="26" height="26"/><rect x="207" y="132" width="26" height="26"/>
                             </g>
                             <rect x="98" y="66" width="64" height="48" class="dg-me"/>
-                            <text x="130" y="88" text-anchor="middle" class="dg-t1">MY AS</text>
-                            <text x="130" y="103" text-anchor="middle" class="dg-t2">BGP</text>
+                            <text x="130" y="88" text-anchor="middle" class="dg-t1">AS1323</text>
+                            <text x="130" y="103" text-anchor="middle" class="dg-t2">LIBERANET</text>
                             <text x="40" y="39" text-anchor="middle" class="dg-t3">AS</text>
                             <text x="225" y="44" text-anchor="middle" class="dg-t3">AS</text>
                             <text x="45" y="154" text-anchor="middle" class="dg-t3">AS</text>
@@ -269,23 +270,23 @@
                 <div class="unit">
                     <span class="ok">●</span>
                     <span class="unit-logo"><span class="mono-logo logo-proxmox" style="--brand:#E57000"></span></span>
-                    <span class="unit-name">proxmox-ve.service</span>
+                    <span class="unit-name">pve-cluster.service</span>
                     <span class="unit-state">active running</span>
-                    <span class="unit-desc" data-i18n="net.proxmox">Virtualization of my servers: VMs, LXC containers, storage and backups.</span>
+                    <span class="unit-desc" data-i18n="net.proxmox">Three-node Proxmox VE cluster: VMs, LXC containers, storage, backups and automation through the Proxmox API.</span>
                 </div>
                 <div class="unit">
                     <span class="ok">●</span>
                     <span class="unit-logo glyph">DNS</span>
-                    <span class="unit-name">named.service</span>
+                    <span class="unit-name">technitium-dns.service</span>
                     <span class="unit-state">active running</span>
-                    <span class="unit-desc" data-i18n="net.dns">Running authoritative and recursive DNS servers, managing zones and records.</span>
+                    <span class="unit-desc" data-i18n="net.dns">Technitium DNS cluster: authoritative servers for my domains with DNSSEC, recursive no-log resolvers, internal zones.</span>
                 </div>
                 <div class="unit">
                     <span class="ok">●</span>
                     <span class="unit-logo"><img src="assets/img/logos/nginx.svg" alt=""></span>
-                    <span class="unit-name">nginx.service</span>
+                    <span class="unit-name">zoraxy.service</span>
                     <span class="unit-state">active running</span>
-                    <span class="unit-desc" data-i18n="net.proxy">Reverse proxies (Nginx) to expose services securely with HTTPS.</span>
+                    <span class="unit-desc" data-i18n="net.proxy">Reverse proxies (Zoraxy, Nginx) that centralize Let’s Encrypt certificates and expose my services over HTTPS.</span>
                 </div>
                 <div class="unit">
                     <span class="ok">●</span>
@@ -293,6 +294,48 @@
                     <span class="unit-name">bird.service</span>
                     <span class="unit-state">active running</span>
                     <span class="unit-desc" data-i18n="net.routing">Autonomous system, peering, prefixes and route announcements on DN42.</span>
+                </div>
+                <div class="unit">
+                    <span class="ok">●</span>
+                    <span class="unit-logo"><span class="mono-logo logo-wireguard" style="--brand:var(--text)"></span></span>
+                    <span class="unit-name">wireguard.service</span>
+                    <span class="unit-state">active running</span>
+                    <span class="unit-desc" data-i18n="net.vpn">WireGuard VPNs (wg-easy, RouterOS) in split tunnel, and site-to-site tunnels.</span>
+                </div>
+                <div class="unit">
+                    <span class="ok">●</span>
+                    <span class="unit-logo"><img src="assets/img/logos/grafana.svg" alt=""></span>
+                    <span class="unit-name">zabbix-server.service</span>
+                    <span class="unit-state">active running</span>
+                    <span class="unit-desc" data-i18n="net.monitor">Monitoring with Zabbix and Grafana, and a public status page.</span>
+                </div>
+                <div class="unit">
+                    <span class="ok">●</span>
+                    <span class="unit-logo glyph">IPA</span>
+                    <span class="unit-name">ipa.service</span>
+                    <span class="unit-state">active running</span>
+                    <span class="unit-desc" data-i18n="net.ipa">FreeIPA (LDAP + Kerberos) on AlmaLinux and a Gitolite git server, for a 42-style lab at home.</span>
+                </div>
+                <div class="unit">
+                    <span class="ok">●</span>
+                    <span class="unit-logo"><span class="mono-logo logo-openmediavault" style="--brand:#5DACDF"></span></span>
+                    <span class="unit-name">omv-nas.service</span>
+                    <span class="unit-state">active running</span>
+                    <span class="unit-desc" data-i18n="net.nas">NAS on OpenMediaVault: SMB shares and LACP link aggregation.</span>
+                </div>
+                <div class="unit">
+                    <span class="ok">●</span>
+                    <span class="unit-logo"><span class="mono-logo logo-jellyfin" style="--brand:#AA5CC3"></span></span>
+                    <span class="unit-name">selfhosted.target</span>
+                    <span class="unit-state">active running</span>
+                    <span class="unit-desc" data-i18n="net.selfhosted">Self-hosted services: Jellyfin, mail server, Coder (cloud dev environments).</span>
+                </div>
+                <div class="unit">
+                    <span class="ok">●</span>
+                    <span class="unit-logo"><img src="assets/img/logos/debian.svg" alt=""></span>
+                    <span class="unit-name">debootstrap.service</span>
+                    <span class="unit-state">active running</span>
+                    <span class="unit-desc" data-i18n="net.iso">Custom Debian images built with debootstrap, to deploy preconfigured servers.</span>
                 </div>
             </div>
         </section>
@@ -323,6 +366,7 @@
                     <li><span class="mono-logo logo-express" style="--brand:var(--text)"></span>express</li>
                     <li><span class="mono-logo logo-discord" style="--brand:#5865F2"></span>discord.js</li>
                     <li><span class="mono-logo logo-discord" style="--brand:#5865F2"></span>disnake</li>
+                    <li><img src="assets/img/logos/django.svg" alt="">django</li>
                     <li><img src="assets/img/logos/tauri.svg" alt="">tauri</li>
                     <li><span class="txt-logo">rat</span>ratatui</li>
                     <li><img src="assets/img/logos/qt.svg" alt="">pyqt5</li>
@@ -336,6 +380,9 @@
                     <li><img src="assets/img/logos/linux.svg" alt="">linux</li>
                     <li><img src="assets/img/logos/debian.svg" alt="">debian</li>
                     <li><img src="assets/img/logos/ubuntu.svg" alt="">ubuntu</li>
+                    <li><span class="mono-logo logo-almalinux" style="--brand:var(--text)"></span>almalinux</li>
+                    <li><span class="mono-logo logo-mikrotik" style="--brand:var(--text)"></span>routeros</li>
+                    <li><span class="mono-logo logo-proxmox" style="--brand:#E57000"></span>proxmox-ve</li>
                     <li><img src="assets/img/logos/windows11.svg" alt="">windows</li>
                     <li><img src="assets/img/logos/android.svg" alt="">android</li>
                 </ul>
@@ -350,6 +397,17 @@
                     <li><img src="assets/img/logos/nginx.svg" alt="">nginx</li>
                     <li><span class="mono-logo logo-wireguard" style="--brand:var(--text)"></span>wireguard</li>
                     <li><span class="mono-logo logo-pterodactyl" style="--brand:#10539F"></span>pterodactyl</li>
+                    <li><span class="txt-logo">tec</span>technitium</li>
+                    <li><span class="txt-logo">zor</span>zoraxy</li>
+                    <li><span class="mono-logo logo-letsencrypt" style="--brand:#2C7ACC"></span>lets-encrypt</li>
+                    <li><span class="mono-logo logo-cloudflare" style="--brand:#F38020"></span>cloudflare</li>
+                    <li><span class="txt-logo">zab</span>zabbix</li>
+                    <li><img src="assets/img/logos/grafana.svg" alt="">grafana</li>
+                    <li><span class="txt-logo">fre</span>freeipa</li>
+                    <li><span class="txt-logo">git</span>gitolite</li>
+                    <li><span class="mono-logo logo-openmediavault" style="--brand:#5DACDF"></span>openmediavault</li>
+                    <li><span class="mono-logo logo-jellyfin" style="--brand:#AA5CC3"></span>jellyfin</li>
+                    <li><span class="txt-logo">ufw</span>ufw</li>
                     <li><img src="assets/img/logos/mariadb.svg" alt="">mariadb</li>
                     <li><img src="assets/img/logos/mysql.svg" alt="">mysql</li>
                     <li><img src="assets/img/logos/sqlite.svg" alt="">sqlite</li>
@@ -391,6 +449,8 @@
                 <div class="pip-row"><span>PyQt5 / tkinter</span><span data-i18n="lib.tk">Desktop GUI applications.</span></div>
                 <div class="pip-row"><span>pygame</span><span data-i18n="lib.pygame">2D games (Tetris, Snake…).</span></div>
                 <div class="pip-row"><span>tabulate</span><span data-i18n="lib.tabulate">Clean text tables for logs and bot output.</span></div>
+                <div class="pip-row"><span>pytest</span><span data-i18n="lib.pytest">Test suites for my libraries (Volta.py).</span></div>
+                <div class="pip-row"><span>Django</span><span data-i18n="lib.django">Web apps with a database and an admin (wealth tracker).</span></div>
                 <div class="pip-row"><span>python-dotenv</span><span data-i18n="lib.dotenv">Configuration and secrets through .env files.</span></div>
             </div>
 
