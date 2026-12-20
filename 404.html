@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page not found · Zerbaib</title>
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#0a1322">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;700&family=Ubuntu+Condensed&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('theme');
+                if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) { }
+        })();
+    </script>
+</head>
+<body>
+    <main>
+        <section class="hero">
+            <div class="crest" aria-hidden="true">
+                <span class="crest-ring"></span>
+                <img src="/assets/img/logo-264.png" alt="" width="264" height="264">
+            </div>
+            <h1>404</h1>
+            <p class="hero-role">Page not found · Page introuvable</p>
+            <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+            <p class="hero-lead">This page does not exist or has moved.<br>Cette page n’existe pas ou a été déplacée.</p>
+            <div class="actions actions-center">
+                <a class="btn btn-primary" href="/">Back to the portfolio</a>
+                <a class="btn" href="/fr/" hreflang="fr" lang="fr">Retour au portfolio</a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

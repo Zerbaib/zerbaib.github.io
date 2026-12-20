@@ -4,8 +4,33 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zerbaib · Portfolio</title>
-    <meta name="description" content="Zerbaib (Hugo) — developer, system and network administrator, co-founder of Liberanet (AS4242421323) on DN42.">
+    <title>Zerbaib (Hugo) – Developer, System &amp; Network Administrator</title>
+    <meta name="description" content="Portfolio of Zerbaib (Hugo), French developer and system &amp; network administrator: Python, Rust, Node.js, MikroTik, Proxmox, and Liberanet (AS4242421323) on DN42.">
+    <meta name="author" content="Zerbaib">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <link rel="canonical" href="https://zerbaib.fr/">
+    <link rel="alternate" hreflang="en" href="https://zerbaib.fr/">
+    <link rel="alternate" hreflang="fr" href="https://zerbaib.fr/fr/">
+    <link rel="alternate" hreflang="x-default" href="https://zerbaib.fr/">
+    <link rel="me" href="https://github.com/Zerbaib">
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Zerbaib">
+    <meta property="og:title" content="Zerbaib (Hugo) – Developer, System &amp; Network Administrator">
+    <meta property="og:description" content="Portfolio of Zerbaib (Hugo), French developer and system &amp; network administrator: Python, Rust, Node.js, MikroTik, Proxmox, and Liberanet (AS4242421323) on DN42.">
+    <meta property="og:url" content="https://zerbaib.fr/">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:image" content="https://zerbaib.fr/assets/img/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Zerbaib – developer, sysadmin and network admin">
+    <meta property="profile:username" content="Zerbaib">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Zerbaib (Hugo) – Developer, System &amp; Network Administrator">
+    <meta name="twitter:description" content="Portfolio of Zerbaib (Hugo), French developer and system &amp; network administrator: Python, Rust, Node.js, MikroTik, Proxmox, and Liberanet (AS4242421323) on DN42.">
+    <meta name="twitter:image" content="https://zerbaib.fr/assets/img/og.jpg">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://zerbaib.fr/#website","url":"https://zerbaib.fr/","name":"Zerbaib","alternateName":"Zerbaib Portfolio","inLanguage":["en","fr"],"publisher":{"@id":"https://zerbaib.fr/#person"}},{"@type":"ProfilePage","@id":"https://zerbaib.fr/#page","url":"https://zerbaib.fr/","name":"Zerbaib (Hugo) – Developer, System & Network Administrator","inLanguage":"en","isPartOf":{"@id":"https://zerbaib.fr/#website"},"mainEntity":{"@id":"https://zerbaib.fr/#person"},"primaryImageOfPage":"https://zerbaib.fr/assets/img/og.jpg"},{"@type":"Person","@id":"https://zerbaib.fr/#person","name":"Zerbaib","alternateName":"Hugo","givenName":"Hugo","url":"https://zerbaib.fr/","image":"https://zerbaib.fr/assets/img/logo-512.png","email":"mailto:me@zerbaib.fr","jobTitle":"Developer, system and network administrator","description":"French developer and system & network administrator with more than 7 years of experience, co-founder of Liberanet (AS4242421323) on DN42.","address":{"@type":"PostalAddress","addressCountry":"FR"},"knowsLanguage":["fr","en"],"sameAs":["https://github.com/Zerbaib"],"knowsAbout":["Python","Rust","Node.js","Bash","SQL","Linux","Debian","Proxmox VE","MikroTik RouterOS","Cisco IOS","BGP","DN42","DNS","WireGuard","Reverse proxy","Docker","Nginx","Self-hosting","Discord bots"]},{"@type":"ItemList","@id":"https://zerbaib.fr/#projects","name":"Projects","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"WebSite","name":"MK8DX Times","url":"https://mk8dxtimes.com","author":{"@id":"https://zerbaib.fr/#person"}}},{"@type":"ListItem","position":2,"item":{"@type":"SoftwareSourceCode","name":"Volta.py","codeRepository":"https://github.com/Zerbaib/Volta.py","programmingLanguage":"Python","author":{"@id":"https://zerbaib.fr/#person"}}},{"@type":"ListItem","position":3,"item":{"@type":"SoftwareApplication","name":"TheNewOldWinBox","alternateName":"RosBox","url":"https://github.com/Zerbaib/RosBox","applicationCategory":"NetworkingApplication","operatingSystem":"Windows, Linux","author":{"@id":"https://zerbaib.fr/#person"}}},{"@type":"ListItem","position":4,"item":{"@type":"SoftwareApplication","name":"Rackline","applicationCategory":"DeveloperApplication","operatingSystem":"Linux, Windows","author":{"@id":"https://zerbaib.fr/#person"}}}]}]}</script>
+    <link rel="manifest" href="site.webmanifest">
     <meta name="theme-color" content="#0a1322">
     <link rel="icon" href="favicon.ico" sizes="48x48">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
@@ -15,6 +40,19 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400&family=Ubuntu+Condensed&family=Ubuntu+Mono:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
+    <!-- en-only -->
+    <script>
+        /* Send French visitors (first visit, saved choice or old ?lang=fr links) to the French page */
+        (function () {
+            try {
+                var q = new URLSearchParams(location.search).get('lang');
+                var saved = localStorage.getItem('lang');
+                var want = q || saved || ((navigator.language || '').toLowerCase().indexOf('fr') === 0 ? 'fr' : 'en');
+                if (want === 'fr') location.replace('fr/' + location.hash);
+            } catch (e) { }
+        })();
+    </script>
+    <!-- /en-only -->
     <!-- Apply saved theme before paint to avoid a flash -->
     <script>
         (function () {
@@ -31,8 +69,8 @@
     <!-- ============ NAVIGATION ============ -->
     <header class="nav">
         <div class="nav-inner">
-            <a href="#top" class="brand" aria-label="Zerbaib — home">
-                <span class="brand-mark"><img src="assets/img/Z_no_bg.png" alt=""></span>
+            <a href="#top" class="brand" aria-label="Zerbaib — home" data-i18n-aria-label="aria.home">
+                <span class="brand-mark"><img src="assets/img/logo-264.png" alt="" width="264" height="264"></span>
                 <span class="brand-name">Zerbaib</span>
             </a>
             <nav class="nav-links" id="nav-links" aria-label="Sections">
@@ -42,8 +80,8 @@
                 <a href="#contact" data-i18n="nav.contact">Contact</a>
             </nav>
             <div class="nav-actions">
-                <button class="icon-btn" id="lang-toggle" type="button" aria-label="Change language" title="FR / EN"><span id="lang-label">FR</span></button>
-                <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme" title="Theme">
+                <a class="icon-btn" id="lang-toggle" href="fr/" hreflang="fr" lang="fr" aria-label="Version française" title="Français">FR</a>
+                <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme" data-i18n-aria-label="aria.theme">
                     <svg class="i-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
                     <svg class="i-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
                 </button>
@@ -59,10 +97,10 @@
         <section class="hero">
             <div class="crest" aria-hidden="true">
                 <span class="crest-ring"></span>
-                <img src="assets/img/Z_no_bg.png" alt="">
+                <img src="assets/img/logo-264.png" alt="" width="264" height="264" fetchpriority="high">
             </div>
             <h1>Zerbaib</h1>
-            <p class="hero-name">Hugo <img src="assets/img/verified.png" alt="verified" class="verified"></p>
+            <p class="hero-name">Hugo <img src="assets/img/verified.png" alt="" class="verified" width="200" height="200"></p>
             <p class="hero-role" data-i18n="hero.role">Developer · System &amp; network administrator</p>
             <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
             <p class="hero-lead" data-i18n="hero.lead">French developer with more than 7 years of experience, who loves building things end to end: from Python libraries and Rust tools to routers, hypervisors and Liberanet, the autonomous system I co-founded on DN42.</p>
@@ -104,7 +142,7 @@
                     </div>
                 </div>
                 <figure class="project-visual">
-                    <a href="https://mk8dxtimes.com" target="_blank" rel="noopener"><img src="assets/img/screens/mk8dxtimes.jpg" alt="MK8DX Times" loading="lazy"></a>
+                    <a href="https://mk8dxtimes.com" target="_blank" rel="noopener"><img src="assets/img/screens/mk8dxtimes.jpg" alt="MK8DX Times: Mario Kart 8 Deluxe time trial leaderboard" data-i18n-alt="alt.mk8" width="800" height="420" loading="lazy" decoding="async"></a>
                 </figure>
             </article>
 
@@ -157,7 +195,7 @@
                     </div>
                 </div>
                 <figure class="project-visual">
-                    <img src="assets/img/screens/rosbox.png" alt="RosBox: Interface List and terminal" loading="lazy">
+                    <img src="assets/img/screens/rosbox.png" alt="TheNewOldWinBox (RosBox): interface list and terminal of a MikroTik router" data-i18n-alt="alt.rosbox" width="1100" height="700" loading="lazy" decoding="async">
                 </figure>
             </article>
 
@@ -179,13 +217,13 @@
                     </div>
                 </div>
                 <figure class="project-visual">
-                    <img src="assets/img/screens/rackline.png" alt="Rackline: host tree and host details in the terminal UI" loading="lazy">
+                    <img src="assets/img/screens/rackline.png" alt="Rackline: host tree and host details in the terminal UI" data-i18n-alt="alt.rackline" width="1000" height="563" loading="lazy" decoding="async">
                 </figure>
             </article>
 
             <h3 class="minor-title" data-i18n="projects.others">Other projects</h3>
             <div class="minor">
-                <img src="assets/img/screens/screen003.png" alt="LiberaGroup" loading="lazy">
+                <img src="assets/img/screens/screen003.png" alt="LiberaGroup logo" data-i18n-alt="alt.lg" width="200" height="200" loading="lazy" decoding="async">
                 <div>
                     <h4>LiberaGroup <span class="badge badge-muted" data-i18n="status.closed">Closed</span></h4>
                     <p data-i18n="other.lg">French non-profit (law 1901) founded by four IT students to make IT simple and accessible. The association has since closed.</p>
@@ -474,7 +512,7 @@
 
     <!-- ============ FOOTER ============ -->
     <footer class="footer">
-        <div class="footer-mark"><img src="assets/img/Z_no_bg.png" alt=""></div>
+        <div class="footer-mark"><img src="assets/img/logo-264.png" alt="" width="264" height="264"></div>
         <p><strong>Made with ❤️ by Zerbaib | © 2026</strong></p>
         <p class="footer-legal" data-i18n="footer.legal">This website is hosted on GitHub Pages, and it respects EU and American law.</p>
     </footer>
