@@ -204,7 +204,7 @@ main { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
    Hero
    ========================================================== */
 .hero { text-align: center; padding: 96px 0 84px; }
-.crest { position: relative; width: 132px; height: 132px; margin: 0 auto 30px; display: grid; place-items: center; }
+.crest { position: relative; width: 132px; height: 132px; margin: 0 auto 36px; display: grid; place-items: center; }
 .crest img { width: 62px; height: 62px; position: relative; }
 .crest::before, .crest-ring {
   content: "";
@@ -219,7 +219,6 @@ main { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
   border-radius: 50%;
   border: 1px dashed var(--line);
 }
-.hero .eyebrow { margin-bottom: 16px; }
 .hero h1 {
   font-size: clamp(52px, 9vw, 96px);
   font-weight: 300;
