@@ -4,37 +4,46 @@
     'use strict';
 
     var FR = {
-        'nav.projects': 'projets',
-        'nav.network': 'réseau',
-        'nav.skills': 'compétences',
-        'nav.contact': 'contact',
+        'net.isoTitle': 'Images Debian',
+        'net.selfhostedTitle': 'Auto-hébergement',
+        'net.nasTitle': 'Stockage',
+        'net.ipaTitle': 'Identité &amp; Git',
+        'net.monitorTitle': 'Supervision',
+        'hero.stat4': 'projets phares',
+        'hero.contact': 'Me contacter',
+        'hero.role': 'Développeur · Administrateur systèmes &amp; réseaux',
+        'hero.eyebrow': 'Portfolio · Depuis 2019',
+        'nav.projects': 'Projets',
+        'nav.network': 'Infrastructure',
+        'nav.skills': 'Compétences',
+        'nav.contact': 'Contact',
 
         'hero.tagline': '<span class="accent">Développeur</span> Python, expert en bots Discord et passionné de <span class="accent">réseau &amp; serveurs</span>.',
-        'hero.lead': 'Développeur français qui aime construire de A à Z : des librairies Python et des bots Discord jusqu’aux routeurs, aux hyperviseurs et à mon propre système autonome sur DN42.',
-        'hero.cta': 'Voir mes projets',
+        'hero.lead': 'Développeur français qui aime construire de A à Z : des librairies Python et des outils en Rust jusqu’aux routeurs, aux hyperviseurs et à Liberanet, le système autonome que j’ai cofondé sur DN42.',
+        'hero.cta': 'Découvrir mes travaux',
         'nf.role': 'Développeur Python',
         'nf.focus': 'Bots Discord · réseau &amp; serveurs',
-        'hero.stat1': '7+ ans de développement',
-        'hero.stat2': 'opérateur sur DN42',
-        'hero.stat3': 'France',
+        'hero.stat1': 'ans de développement',
+        'hero.stat2': 'Liberanet sur DN42',
+        'hero.stat3': 'basé en France',
 
         'projects.title': 'Projets phares',
         'projects.sub': 'Les projets dont je suis le plus fier.',
-        'projects.flagship': 'projet-phare',
+        'projects.flagship': 'Projet phare',
         'projects.others': 'Autres projets',
         'common.repo': 'Voir le dépôt',
         'common.discord': 'Rejoindre le Discord',
 
-        'status.discontinued': 'arrêté',
-        'status.closed': 'fermée',
-        'volta.notice': '⚠ L’application Volta a fermé : son API et cette librairie ne fonctionnent plus. Le code reste en ligne en archive.',
+        'status.discontinued': 'Arrêté',
+        'status.closed': 'Fermée',
+        'volta.notice': 'L’application Volta a fermé : son API et cette librairie ne fonctionnent plus. Le code reste en ligne en archive.',
         'volta.desc': 'C’était la librairie Python officielle de l’API publique de Volta Music : un client léger avec une interface claire <code>client.get</code> / <code>post</code> / <code>put</code> / <code>delete</code> pour gérer sa bibliothèque, ses playlists et le catalogue global.',
         'volta.f1': 'Gestion automatique du token : récupération, rafraîchissement et sauvegarde sur disque',
         'volta.f2': 'Nouvelle tentative silencieuse sur une 401 et thread de rafraîchissement en arrière-plan',
         'volta.f3': 'Exceptions typées (NotFoundError, RateLimitError…)',
         'volta.f4': 'Context manager pour un arrêt propre, helpers de recherche côté client',
 
-        'rosbox.private': 'code source fermé',
+        'rosbox.private': 'Code source fermé',
         'rack.desc': 'Un gestionnaire de connexions SSH pour mes serveurs, routeurs et switchs, en interface terminal et en application de bureau. Hôtes, identifiants et clés sont stockés dans une base MariaDB chiffrée côté client : je retrouve tout mon parc depuis n’importe quel poste.',
         'rack.f1': 'Client SSH intégré en onglets, vue divisée, transferts SFTP et vérification des empreintes',
         'rack.f2': 'Coffre chiffré (Argon2id + XChaCha20-Poly1305) et sauvegardes chiffrées',
@@ -55,7 +64,7 @@
         'mk8.f3': 'Système de points pour classer les joueurs sur l’ensemble des circuits',
         'mk8.f4': 'Comptes joueurs et une communauté Discord',
         'common.visit': 'Voir le site',
-        'other.live': 'en ligne',
+        'other.live': 'En ligne',
         'other.lg': 'Association loi 1901 fondée par quatre étudiants en informatique pour rendre l’informatique simple et accessible. L’association a depuis fermé.',
 
         'network.title': 'Réseau &amp; serveurs',
@@ -73,20 +82,20 @@
         'net.nas': 'NAS sous OpenMediaVault : partages SMB et agrégation de liens LACP.',
         'net.selfhosted': 'Services auto-hébergés : Jellyfin, serveur mail, Coder (environnements de dev en ligne).',
         'net.iso': 'Images Debian sur mesure construites avec debootstrap, pour déployer des serveurs préconfigurés.',
-        'net.routingTitle': 'Routage &amp; BGP',
+        'net.routingTitle': 'Routage BGP',
         'net.routing': 'Système autonome, peering, préfixes et annonces de routes sur DN42.',
 
         'skills.title': 'Compétences',
         'skills.sub': 'Les langages, systèmes et outils que j’utilise au quotidien.',
-        'skills.lang': 'langages',
-        'skills.os': 'systemes-exploitation',
-        'skills.tools': 'outils-serveurs-bdd',
-        'skills.libs': 'Librairies Python que je maîtrise',
-        'skills.learning': 'en-apprentissage',
-        'skills.frameworks': 'frameworks-librairies',
-        'skills.hardware': 'materiel',
-        'skills.crates': 'Crates Rust que j’utilise (Rackline)',
-        'skills.npm': 'Paquets Node.js que j’utilise (mk8dxtimes.com, dashboards)',
+        'skills.lang': 'Langages',
+        'skills.os': 'Systèmes d’exploitation',
+        'skills.tools': 'Outils, serveurs &amp; bases de données',
+        'skills.libs': 'Librairies Python',
+        'skills.learning': 'En cours d’apprentissage',
+        'skills.frameworks': 'Frameworks &amp; librairies',
+        'skills.hardware': 'Matériel',
+        'skills.crates': 'Crates Rust',
+        'skills.npm': 'Paquets Node.js',
         'lib.aiohttp': 'HTTP asynchrone pour les bots et les clients d’API.',
         'lib.dactyl': 'API du panel Pterodactyl, pour gérer des serveurs de jeu depuis Discord.',
         'lib.revolt': 'Bots pour la plateforme de chat Revolt.',
@@ -160,29 +169,31 @@
         store('theme', next);
     });
 
-    /* ---------- tmux status bar: clock ---------- */
-    var clock = document.getElementById('sb-clock');
-    function tick() {
-        var d = new Date();
-        clock.textContent = ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2);
-    }
-    tick();
-    setInterval(tick, 15000);
-
-    /* ---------- tmux status bar: highlight the current window ---------- */
-    var tabs = document.querySelectorAll('#sb-windows a');
+    /* ---------- Navigation: highlight the current section ---------- */
+    var links = document.querySelectorAll('#nav-links a');
     var targets = [];
-    tabs.forEach(function (a) {
+    links.forEach(function (a) {
         var el = document.getElementById(a.getAttribute('href').slice(1));
-        if (el) targets.push({ tab: a, el: el });
+        if (el) targets.push({ link: a, el: el });
     });
     function onScroll() {
-        var y = window.scrollY + window.innerHeight * 0.35;
-        var current = targets[0];
+        var y = window.scrollY + window.innerHeight * 0.3;
+        var current = null;
         targets.forEach(function (t) { if (t.el.offsetTop <= y) current = t; });
         if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) current = targets[targets.length - 1];
-        tabs.forEach(function (a) { a.classList.toggle('active', a === current.tab); });
+        links.forEach(function (a) { a.classList.toggle('active', !!current && a === current.link); });
     }
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
+
+    /* ---------- Mobile menu ---------- */
+    var menu = document.getElementById('nav-links');
+    var menuBtn = document.getElementById('menu-toggle');
+    menuBtn.addEventListener('click', function () {
+        var open = menu.classList.toggle('open');
+        menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    menu.addEventListener('click', function (e) {
+        if (e.target.tagName === 'A') { menu.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); }
+    });
 })();

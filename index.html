@@ -5,14 +5,15 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Zerbaib · Portfolio</title>
-    <meta name="description" content="Zerbaib (Hugo) — Python developer, Discord bot expert, network & server enthusiast, DN42 AS operator.">
+    <meta name="description" content="Zerbaib (Hugo) — developer, system and network administrator, co-founder of Liberanet (AS4242421323) on DN42.">
+    <meta name="theme-color" content="#0a1322">
     <link rel="icon" href="favicon.ico" sizes="48x48">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
     <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
     <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
     <!-- Apply saved theme before paint to avoid a flash -->
     <script>
@@ -27,503 +28,457 @@
 </head>
 
 <body>
-    <!-- ============ WINDOW TITLE BAR ============ -->
-    <header class="titlebar">
-        <div class="titlebar-inner">
-            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-            <a href="#top" class="title"><img src="assets/img/Z_no_bg.png" alt="">zerbaib@portfolio: ~ <span class="dim">— bash</span></a>
-            <div class="title-actions">
-                <button class="key" id="lang-toggle" type="button" aria-label="Change language" title="FR / EN"><span id="lang-label">FR</span></button>
-                <button class="key" id="theme-toggle" type="button" aria-label="Toggle theme" title="Theme">
-                    <svg class="i-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-                    <svg class="i-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    <!-- ============ NAVIGATION ============ -->
+    <header class="nav">
+        <div class="nav-inner">
+            <a href="#top" class="brand" aria-label="Zerbaib — home">
+                <span class="brand-mark"><img src="assets/img/Z_no_bg.png" alt=""></span>
+                <span class="brand-name">Zerbaib</span>
+            </a>
+            <nav class="nav-links" id="nav-links" aria-label="Sections">
+                <a href="#projects" data-i18n="nav.projects">Projects</a>
+                <a href="#network" data-i18n="nav.network">Infrastructure</a>
+                <a href="#skills" data-i18n="nav.skills">Skills</a>
+                <a href="#contact" data-i18n="nav.contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="icon-btn" id="lang-toggle" type="button" aria-label="Change language" title="FR / EN"><span id="lang-label">FR</span></button>
+                <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme" title="Theme">
+                    <svg class="i-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                    <svg class="i-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+                <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Menu" aria-expanded="false">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
                 </button>
             </div>
         </div>
     </header>
 
     <main id="top">
-        <!-- ============ NEOFETCH ============ -->
-        <section class="block hero">
-            <p class="cmd"><span class="ps1"><b>zerbaib</b>@portfolio:<i>~</i>$</span> <span class="type">neofetch</span></p>
-            <pre class="banner" role="img" aria-label="ZERBAIB">███████╗███████╗██████╗ ██████╗  █████╗ ██╗██████╗
-╚══███╔╝██╔════╝██╔══██╗██╔══██╗██╔══██╗██║██╔══██╗
-  ███╔╝ █████╗  ██████╔╝██████╔╝███████║██║██████╔╝
- ███╔╝  ██╔══╝  ██╔══██╗██╔══██╗██╔══██║██║██╔══██╗
-███████╗███████╗██║  ██║██████╔╝██║  ██║██║██████╔╝
-╚══════╝╚══════╝╚═╝  ╚═╝╚═════╝ ╚═╝  ╚═╝╚═╝╚═════╝</pre>
-            <div class="neofetch">
-                <div class="nf-logo">
-                    <img src="assets/img/Z_no_bg.png" alt="Zerbaib">
-                </div>
-                <div class="nf-info">
-                    <p class="nf-head"><b>zerbaib</b>@<b>portfolio</b></p>
-                    <p class="nf-sep">-----------------</p>
-                    <p><span class="k">Name</span>: Hugo · Zerbaib <img src="assets/img/verified.png" alt="verified" class="verified"></p>
-                    <p><span class="k">Role</span>: <span data-i18n="nf.role">Python developer</span></p>
-                    <p><span class="k">Focus</span>: <span data-i18n="nf.focus">Discord bots · network &amp; servers</span></p>
-                    <p><span class="k">Uptime</span>: <span data-i18n="hero.stat1">7+ years of development</span></p>
-                    <p><span class="k">ASN</span>: <span data-i18n="hero.stat2">operator on DN42</span></p>
-                    <p><span class="k">Location</span>: <span data-i18n="hero.stat3">France</span></p>
-                    <p><span class="k">Shell</span>: bash</p>
-                    <p><span class="k">Editor</span>: VS Code · PyCharm</p>
-                    <p class="nf-colors" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></p>
-                </div>
+        <!-- ============ HERO ============ -->
+        <section class="hero">
+            <div class="crest" aria-hidden="true">
+                <span class="crest-ring"></span>
+                <img src="assets/img/Z_no_bg.png" alt="">
             </div>
-
-            <p class="cmd"><span class="ps1"><b>zerbaib</b>@portfolio:<i>~</i>$</span> cat about.txt</p>
-            <p class="out lead" data-i18n="hero.lead">French developer who loves building things end to end: from Python libraries and Discord bots to routers, hypervisors and my own autonomous system on DN42.</p>
-
-            <p class="cmd"><span class="ps1"><b>zerbaib</b>@portfolio:<i>~</i>$</span> ls ./links</p>
-            <div class="out links">
-                <a href="#projects" class="btn btn-primary" data-i18n="hero.cta">See my projects</a>
-                <a href="https://github.com/Zerbaib" class="btn" target="_blank" rel="noopener">github.com/Zerbaib</a>
-                <a href="#contact" class="btn">contact</a>
+            <p class="eyebrow" data-i18n="hero.eyebrow">Portfolio · Since 2019</p>
+            <h1>Zerbaib</h1>
+            <p class="hero-name">Hugo <img src="assets/img/verified.png" alt="verified" class="verified"></p>
+            <p class="hero-role" data-i18n="hero.role">Developer · System &amp; network administrator</p>
+            <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+            <p class="hero-lead" data-i18n="hero.lead">French developer who loves building things end to end: from Python libraries and Rust tools to routers, hypervisors and Liberanet, the autonomous system I co-founded on DN42.</p>
+            <div class="actions actions-center">
+                <a href="#projects" class="btn btn-primary" data-i18n="hero.cta">Discover my work</a>
+                <a href="#contact" class="btn" data-i18n="hero.contact">Get in touch</a>
             </div>
+            <dl class="facts">
+                <div><dt>7+</dt><dd data-i18n="hero.stat1">years of development</dd></div>
+                <div><dt>AS4242421323</dt><dd data-i18n="hero.stat2">Liberanet on DN42</dd></div>
+                <div><dt>4</dt><dd data-i18n="hero.stat4">flagship projects</dd></div>
+                <div><dt>FR</dt><dd data-i18n="hero.stat3">based in France</dd></div>
+            </dl>
         </section>
 
         <!-- ============ PROJECTS ============ -->
-        <section id="projects" class="block">
-            <p class="cmd"><span class="ps1"><b>zerbaib</b>@portfolio:<i>~</i>$</span> ls -l ~/projects --featured</p>
-            <h2 class="comment" data-i18n="projects.title">Featured projects</h2>
-            <p class="out dim" data-i18n="projects.sub">The projects I'm the most proud of.</p>
+        <section id="projects" class="section">
+            <header class="section-head">
+                <p class="section-num">I</p>
+                <h2 data-i18n="projects.title">Featured projects</h2>
+                <p class="section-sub" data-i18n="projects.sub">The projects I'm the most proud of.</p>
+                <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+            </header>
 
-            <article class="box feature">
-                <span class="box-title">mk8dxtimes.com</span>
-                <div class="feature-inner">
-                    <div class="feature-body">
-                        <p class="perm">drwxr-xr-x zerbaib <span class="tag tag-accent" data-i18n="projects.flagship">flagship</span> <span class="tag">node.js</span> <span class="tag">express</span> <span class="tag">sqlite</span> <span class="tag">discord.js</span> <span class="tag tag-ok" data-i18n="other.live">live</span></p>
-                        <h3>MK8DX Times</h3>
-                        <p class="desc" data-i18n="mk8.desc">A community time trial leaderboard for Mario Kart 8 Deluxe, with world records and rankings in 150cc and 200cc on all 96 tracks.</p>
-                        <ul class="checks">
-                            <li data-i18n="mk8.f1">Players submit their best times, every time is checked by moderators</li>
-                            <li data-i18n="mk8.f2">Rankings by track, player, country and region</li>
-                            <li data-i18n="mk8.f3">Points system to rank players across all tracks</li>
-                            <li data-i18n="mk8.f4">Player accounts and a Discord community</li>
-                        </ul>
-                        <div class="links">
-                            <a href="https://mk8dxtimes.com" class="btn btn-primary" target="_blank" rel="noopener" data-i18n="common.visit">Visit the site</a>
-                        </div>
-                    </div>
-                    <div class="feature-visual">
-                        <p class="cmd small"><span class="ps1">$</span> curl -I https://mk8dxtimes.com</p>
-                        <a href="https://mk8dxtimes.com" target="_blank" rel="noopener"><img src="assets/img/screens/mk8dxtimes.jpg" alt="MK8DX Times" class="feature-shot"></a>
+            <article class="project" id="p-mk8">
+                <div class="project-text">
+                    <p class="project-num">I</p>
+                    <h3 class="project-title">MK8DX Times</h3>
+                    <p class="project-tags">Node.js <span class="sep">·</span> Express <span class="sep">·</span> SQLite <span class="sep">·</span> discord.js <span class="badge badge-live" data-i18n="other.live">Live</span></p>
+                    <p class="project-desc" data-i18n="mk8.desc">A community time trial leaderboard for Mario Kart 8 Deluxe, with world records and rankings in 150cc and 200cc on all 96 tracks.</p>
+                    <ul class="points">
+                        <li data-i18n="mk8.f1">Players submit their best times, every time is checked by moderators</li>
+                        <li data-i18n="mk8.f2">Rankings by track, player, country and region</li>
+                        <li data-i18n="mk8.f3">Points system to rank players across all tracks</li>
+                        <li data-i18n="mk8.f4">Player accounts and a Discord community</li>
+                    </ul>
+                    <div class="actions">
+                        <a href="https://mk8dxtimes.com" class="btn btn-primary" target="_blank" rel="noopener" data-i18n="common.visit">Visit the site</a>
                     </div>
                 </div>
+                <figure class="project-visual">
+                    <a href="https://mk8dxtimes.com" target="_blank" rel="noopener"><img src="assets/img/screens/mk8dxtimes.jpg" alt="MK8DX Times" loading="lazy"></a>
+                </figure>
             </article>
 
-            <article class="box feature feature-reverse">
-                <span class="box-title">volta.py</span>
-                <div class="feature-inner">
-                    <div class="feature-body">
-                        <p class="perm">drwxr-xr-x zerbaib <span class="tag tag-accent" data-i18n="projects.flagship">flagship</span> <span class="tag">python</span> <span class="tag">rest-api</span> <span class="tag">requests</span> <span class="tag tag-warn" data-i18n="status.discontinued">discontinued</span></p>
-                        <h3>Volta.py</h3>
-                        <p class="notice" data-i18n="volta.notice">⚠ The Volta app has shut down, so its API and this library no longer work. The code stays online as an archive.</p>
-                        <p class="desc" data-i18n="volta.desc">It was the official Python library for the Volta Music public API: a lightweight client with a clean <code>client.get</code> / <code>post</code> / <code>put</code> / <code>delete</code> interface to manage your library, playlists and the global catalog.</p>
-                        <ul class="checks">
-                            <li data-i18n="volta.f1">Automatic token management: fetch, refresh and persist to disk</li>
-                            <li data-i18n="volta.f2">Silent retry on 401 and background auto-refresh thread</li>
-                            <li data-i18n="volta.f3">Typed exceptions (NotFoundError, RateLimitError…)</li>
-                            <li data-i18n="volta.f4">Context manager for a clean shutdown, client-side search helpers</li>
-                        </ul>
-                        <div class="links">
-                            <a href="https://github.com/VoltaMusic/Volta.py" class="btn btn-primary" target="_blank" rel="noopener" data-i18n="common.repo">View the repository</a>
-                        </div>
-                    </div>
-                    <div class="feature-visual">
-                        <p class="cmd small"><span class="ps1">$</span> cat main.py</p>
-<pre class="code"><code><span class="ln">1</span><span class="k">from</span> VoltaLibPython <span class="k">import</span> VoltaClient
-<span class="ln">2</span>
-<span class="ln">3</span><span class="k">with</span> VoltaClient() <span class="k">as</span> client:
-<span class="ln">4</span>    tracks = client.get.library.tracks(
-<span class="ln">5</span>        search=<span class="s">"daft punk"</span>
-<span class="ln">6</span>    )
-<span class="ln">7</span>    pl = client.post.library.playlist(<span class="s">"Roadtrip"</span>)
-<span class="ln">8</span>    client.post.library.playlist_track(
-<span class="ln">9</span>        pl[<span class="s">"id"</span>], tracks[<span class="n">0</span>]
-<span class="ln">10</span>   )</code></pre>
-                        <p class="cmd small install"><span class="ps1">$</span> pip install git+https://github.com/VoltaMusic/Volta.py.git</p>
+            <article class="project project-reverse" id="p-volta">
+                <div class="project-text">
+                    <p class="project-num">II</p>
+                    <h3 class="project-title">Volta.py</h3>
+                    <p class="project-tags">Python <span class="sep">·</span> REST API <span class="sep">·</span> requests <span class="sep">·</span> pytest <span class="badge badge-muted" data-i18n="status.discontinued">Discontinued</span></p>
+                    <p class="notice" data-i18n="volta.notice">The Volta app has shut down, so its API and this library no longer work. The code stays online as an archive.</p>
+                    <p class="project-desc" data-i18n="volta.desc">It was the official Python library for the Volta Music public API: a lightweight client with a clean <code>client.get</code> / <code>post</code> / <code>put</code> / <code>delete</code> interface to manage your library, playlists and the global catalog.</p>
+                    <ul class="points">
+                        <li data-i18n="volta.f1">Automatic token management: fetch, refresh and persist to disk</li>
+                        <li data-i18n="volta.f2">Silent retry on 401 and background auto-refresh thread</li>
+                        <li data-i18n="volta.f3">Typed exceptions (NotFoundError, RateLimitError…)</li>
+                        <li data-i18n="volta.f4">Context manager for a clean shutdown, client-side search helpers</li>
+                    </ul>
+                    <div class="actions">
+                        <a href="https://github.com/VoltaMusic/Volta.py" class="btn btn-primary" target="_blank" rel="noopener" data-i18n="common.repo">View the repository</a>
                     </div>
                 </div>
+                <figure class="project-visual">
+<pre class="code"><code><span class="k">from</span> VoltaLibPython <span class="k">import</span> VoltaClient
+
+<span class="k">with</span> VoltaClient() <span class="k">as</span> client:
+    tracks = client.get.library.tracks(
+        search=<span class="s">"daft punk"</span>
+    )
+    pl = client.post.library.playlist(<span class="s">"Roadtrip"</span>)
+    client.post.library.playlist_track(
+        pl[<span class="s">"id"</span>], tracks[<span class="n">0</span>]
+    )</code></pre>
+                </figure>
             </article>
 
-            <article class="box feature">
-                <span class="box-title">TheNewOldWinBox</span>
-                <div class="feature-inner">
-                    <div class="feature-body">
-                        <p class="perm">drwxr-x--- zerbaib <span class="tag tag-accent" data-i18n="projects.flagship">flagship</span> <span class="tag">c</span> <span class="tag">sdl2</span> <span class="tag">mikrotik</span> <span class="tag tag-warn" data-i18n="rosbox.private">closed source</span></p>
-                        <h3>TheNewOldWinBox <span class="muted">(RosBox)</span></h3>
-                        <p class="desc" data-i18n="rosbox.desc">A desktop client for MikroTik RouterOS v7 that looks and feels like the classic Winbox 3 from the Windows 95 era. Written from scratch in C: every pixel is drawn by hand, with no widget library.</p>
-                        <ul class="checks">
-                            <li data-i18n="rosbox.f1">Speaks the Winbox protocol (TCP 8291) itself: EC-SRP5 login and encrypted M2 messages</li>
-                            <li data-i18n="rosbox.f2">Neighbor discovery (MNDP), connect by MAC address and MAC-Telnet console</li>
-                            <li data-i18n="rosbox.f3">Full Winbox menu tree, movable MDI windows, interface list as a tree, live traffic graph and Torch</li>
-                            <li data-i18n="rosbox.f4">Ready-to-run Linux and Windows builds that update themselves in one click</li>
-                        </ul>
-                        <div class="links">
-                            <a href="https://github.com/Zerbaib/RosBox/releases/latest" class="btn btn-primary" target="_blank" rel="noopener" data-i18n="rosbox.download">Download RosBox</a>
-                            <a href="https://github.com/Zerbaib/RosBox" class="btn" target="_blank" rel="noopener" data-i18n="rosbox.page">Download page</a>
-                        </div>
-                    </div>
-                    <div class="feature-visual">
-                        <p class="cmd small"><span class="ps1">$</span> ./rosbox --demo</p>
-                        <img src="assets/img/screens/rosbox.png" alt="RosBox: Interface List and terminal" class="feature-shot">
+            <article class="project" id="p-rosbox">
+                <div class="project-text">
+                    <p class="project-num">III</p>
+                    <h3 class="project-title">TheNewOldWinBox <span class="project-alias">RosBox</span></h3>
+                    <p class="project-tags">C <span class="sep">·</span> SDL2 <span class="sep">·</span> MikroTik <span class="badge badge-muted" data-i18n="rosbox.private">Closed source</span></p>
+                    <p class="project-desc" data-i18n="rosbox.desc">A desktop client for MikroTik RouterOS v7 that looks and feels like the classic Winbox 3 from the Windows 95 era. Written from scratch in C: every pixel is drawn by hand, with no widget library.</p>
+                    <ul class="points">
+                        <li data-i18n="rosbox.f1">Speaks the Winbox protocol (TCP 8291) itself: EC-SRP5 login and encrypted M2 messages</li>
+                        <li data-i18n="rosbox.f2">Neighbor discovery (MNDP), connect by MAC address and MAC-Telnet console</li>
+                        <li data-i18n="rosbox.f3">Full Winbox menu tree, movable MDI windows, interface list as a tree, live traffic graph and Torch</li>
+                        <li data-i18n="rosbox.f4">Ready-to-run Linux and Windows builds that update themselves in one click</li>
+                    </ul>
+                    <div class="actions">
+                        <a href="https://github.com/Zerbaib/RosBox/releases/latest" class="btn btn-primary" target="_blank" rel="noopener" data-i18n="rosbox.download">Download RosBox</a>
+                        <a href="https://github.com/Zerbaib/RosBox" class="btn" target="_blank" rel="noopener" data-i18n="rosbox.page">Download page</a>
                     </div>
                 </div>
+                <figure class="project-visual">
+                    <img src="assets/img/screens/rosbox.png" alt="RosBox: Interface List and terminal" loading="lazy">
+                </figure>
             </article>
 
-            <article class="box feature feature-reverse">
-                <span class="box-title">rackline</span>
-                <div class="feature-inner">
-                    <div class="feature-body">
-                        <p class="perm">drwxr-xr-x zerbaib <span class="tag tag-accent" data-i18n="projects.flagship">flagship</span> <span class="tag">rust</span> <span class="tag">ssh</span> <span class="tag">tui</span> <span class="tag">tauri</span></p>
-                        <h3>Rackline</h3>
-                        <p class="desc" data-i18n="rack.desc">An SSH connection manager for my servers, routers and switches, with a terminal UI and a desktop app. Every host, credential and key lives in a MariaDB database encrypted on the client side, so I get my whole fleet back from any machine.</p>
-                        <ul class="checks">
-                            <li data-i18n="rack.f1">Built-in SSH client in tabs, split view, SFTP transfers and host key checking</li>
-                            <li data-i18n="rack.f2">Encrypted vault (Argon2id + XChaCha20-Poly1305) and encrypted backups</li>
-                            <li data-i18n="rack.f3">Agentless metrics for Linux, Proxmox and RouterOS, a live <code>rl status</code> overview like <code>top</code>, commands run on many hosts at once</li>
-                            <li data-i18n="rack.f4">Optional built-in WireGuard tunnel, import from ~/.ssh/config and mRemoteNG, Linux and Windows packages and a signed APT repository</li>
-                        </ul>
-                        <div class="links">
-                            <a href="https://github.com/Zerbaib/RackLine" class="btn btn-primary" target="_blank" rel="noopener" data-i18n="common.repo">View the repository</a>
-                            <a href="https://github.com/Zerbaib/RackLine/releases" class="btn" target="_blank" rel="noopener" data-i18n="rack.download">Download</a>
-                        </div>
-                    </div>
-                    <div class="feature-visual">
-                        <p class="cmd small"><span class="ps1">$</span> rl</p>
-                        <img src="assets/img/screens/rackline.png" alt="Rackline: host tree and host details in the terminal UI" class="feature-shot">
-                        <p class="cmd small install"><span class="ps1">$</span> sudo apt install rackline</p>
+            <article class="project project-reverse" id="p-rackline">
+                <div class="project-text">
+                    <p class="project-num">IV</p>
+                    <h3 class="project-title">Rackline</h3>
+                    <p class="project-tags">Rust <span class="sep">·</span> SSH <span class="sep">·</span> TUI <span class="sep">·</span> Tauri</p>
+                    <p class="project-desc" data-i18n="rack.desc">An SSH connection manager for my servers, routers and switches, with a terminal UI and a desktop app. Every host, credential and key lives in a MariaDB database encrypted on the client side, so I get my whole fleet back from any machine.</p>
+                    <ul class="points">
+                        <li data-i18n="rack.f1">Built-in SSH client in tabs, split view, SFTP transfers and host key checking</li>
+                        <li data-i18n="rack.f2">Encrypted vault (Argon2id + XChaCha20-Poly1305) and encrypted backups</li>
+                        <li data-i18n="rack.f3">Agentless metrics for Linux, Proxmox and RouterOS, a live <code>rl status</code> overview like <code>top</code>, commands run on many hosts at once</li>
+                        <li data-i18n="rack.f4">Optional built-in WireGuard tunnel, import from ~/.ssh/config and mRemoteNG, Linux and Windows packages and a signed APT repository</li>
+                    </ul>
+                    <div class="actions">
+                        <a href="https://github.com/Zerbaib/RackLine" class="btn btn-primary" target="_blank" rel="noopener" data-i18n="common.repo">View the repository</a>
+                        <a href="https://github.com/Zerbaib/RackLine/releases" class="btn" target="_blank" rel="noopener" data-i18n="rack.download">Download</a>
                     </div>
                 </div>
+                <figure class="project-visual">
+                    <img src="assets/img/screens/rackline.png" alt="Rackline: host tree and host details in the terminal UI" loading="lazy">
+                </figure>
             </article>
 
-            <p class="cmd"><span class="ps1"><b>zerbaib</b>@portfolio:<i>~</i>$</span> ls ~/projects/others</p>
-            <div class="grid grid-2">
-                <div class="box card">
-                    <span class="box-title">LiberaGroup/</span>
-                    <img src="assets/img/screens/screen003.png" alt="LiberaGroup" class="card-img">
-                    <p class="card-meta"><span class="tag">non-profit</span> <span class="tag tag-warn" data-i18n="status.closed">closed</span></p>
+            <h3 class="minor-title" data-i18n="projects.others">Other projects</h3>
+            <div class="minor">
+                <img src="assets/img/screens/screen003.png" alt="LiberaGroup" loading="lazy">
+                <div>
+                    <h4>LiberaGroup <span class="badge badge-muted" data-i18n="status.closed">Closed</span></h4>
                     <p data-i18n="other.lg">French non-profit (law 1901) founded by four IT students to make IT simple and accessible. The association has since closed.</p>
                 </div>
             </div>
         </section>
 
-        <!-- ============ NETWORK ============ -->
-        <section id="network" class="block">
-            <p class="cmd"><span class="ps1"><b>zerbaib</b>@portfolio:<i>~</i>$</span> systemctl status dn42-bgp</p>
-            <h2 class="comment" data-i18n="network.title">Network &amp; servers</h2>
-            <p class="out dim" data-i18n="network.sub">Beyond code, I build and run my own infrastructure.</p>
+        <!-- ============ INFRASTRUCTURE ============ -->
+        <section id="network" class="section">
+            <header class="section-head">
+                <p class="section-num">II</p>
+                <h2 data-i18n="network.title">Network &amp; servers</h2>
+                <p class="section-sub" data-i18n="network.sub">Beyond code, I build and run my own infrastructure.</p>
+                <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+            </header>
 
-            <article class="box dn42">
-                <span class="box-title">dn42-bgp.service</span>
-                <div class="dn42-inner">
-                    <div class="dn42-text">
-                        <p class="svc"><span class="ok">●</span> dn42-bgp.service — <span data-i18n="dn42.title">Liberanet, the AS I co-founded on DN42</span></p>
-                        <p class="svc-kv"><span class="k">AS:</span> AS4242421323 (Liberanet)</p>
-                        <p class="svc-kv"><span class="k">Loaded:</span> loaded (/etc/bird/bird.conf; <span class="ok">enabled</span>)</p>
-                        <p class="svc-kv"><span class="k">Active:</span> <span class="ok">active (running)</span></p>
-                        <p class="desc" data-i18n="dn42.desc">DN42 is a decentralized network run by enthusiasts that reproduces the technologies of the Internet: BGP, autonomous systems, IP allocations, DNS and a registry. I co-founded Liberanet (AS4242421323) there: we manage our own address space, set up peering sessions with other operators and route traffic with BGP — exactly like an ISP, at home scale.</p>
-                    </div>
-                    <div class="dn42-diagram" aria-hidden="true">
-                        <svg viewBox="0 0 260 180" fill="none">
-                            <g class="dg-links">
-                                <line x1="130" y1="90" x2="40" y2="35"/>
-                                <line x1="130" y1="90" x2="225" y2="40"/>
-                                <line x1="130" y1="90" x2="45" y2="150"/>
-                                <line x1="130" y1="90" x2="220" y2="145"/>
-                                <line x1="40" y1="35" x2="225" y2="40" class="dim"/>
-                                <line x1="45" y1="150" x2="220" y2="145" class="dim"/>
-                            </g>
-                            <g class="dg-peers">
-                                <rect x="27" y="22" width="26" height="26"/><rect x="212" y="27" width="26" height="26"/>
-                                <rect x="32" y="137" width="26" height="26"/><rect x="207" y="132" width="26" height="26"/>
-                            </g>
-                            <rect x="98" y="66" width="64" height="48" class="dg-me"/>
-                            <text x="130" y="88" text-anchor="middle" class="dg-t1">AS1323</text>
-                            <text x="130" y="103" text-anchor="middle" class="dg-t2">LIBERANET</text>
-                            <text x="40" y="39" text-anchor="middle" class="dg-t3">AS</text>
-                            <text x="225" y="44" text-anchor="middle" class="dg-t3">AS</text>
-                            <text x="45" y="154" text-anchor="middle" class="dg-t3">AS</text>
-                            <text x="220" y="149" text-anchor="middle" class="dg-t3">AS</text>
-                        </svg>
-                    </div>
+            <article class="dn42">
+                <div class="dn42-text">
+                    <p class="eyebrow">DN42 · BGP</p>
+                    <h3 data-i18n="dn42.title">Liberanet, the AS I co-founded on DN42</h3>
+                    <p class="asn">AS4242421323</p>
+                    <p data-i18n="dn42.desc">DN42 is a decentralized network run by enthusiasts that reproduces the technologies of the Internet: BGP, autonomous systems, IP allocations, DNS and a registry. I co-founded Liberanet (AS4242421323) there: we manage our own address space, set up peering sessions with other operators and route traffic with BGP — exactly like an ISP, at home scale.</p>
+                </div>
+                <div class="dn42-diagram" aria-hidden="true">
+                    <svg viewBox="0 0 260 200" fill="none">
+                        <circle cx="130" cy="100" r="78" class="dg-orbit"/>
+                        <g class="dg-links">
+                            <line x1="130" y1="100" x2="130" y2="22"/><line x1="130" y1="100" x2="208" y2="100"/>
+                            <line x1="130" y1="100" x2="130" y2="178"/><line x1="130" y1="100" x2="52" y2="100"/>
+                        </g>
+                        <g class="dg-peers">
+                            <circle cx="130" cy="22" r="11"/><circle cx="208" cy="100" r="11"/>
+                            <circle cx="130" cy="178" r="11"/><circle cx="52" cy="100" r="11"/>
+                        </g>
+                        <circle cx="130" cy="100" r="34" class="dg-me"/>
+                        <text x="130" y="97" text-anchor="middle" class="dg-t1">AS1323</text>
+                        <text x="130" y="111" text-anchor="middle" class="dg-t2">LIBERANET</text>
+                    </svg>
                 </div>
             </article>
 
-            <p class="cmd"><span class="ps1"><b>zerbaib</b>@portfolio:<i>~</i>$</span> systemctl list-units --type=service --state=running</p>
-            <div class="units">
-                <div class="unit">
-                    <span class="ok">●</span>
-                    <span class="unit-logo"><span class="mono-logo logo-mikrotik" style="--brand:var(--text)"></span></span>
-                    <span class="unit-name">mikrotik.service</span>
-                    <span class="unit-state">active running</span>
-                    <span class="unit-desc" data-i18n="net.mikrotik">RouterOS configuration: routing, firewall, NAT, VLANs and BGP sessions.</span>
+            <div class="services">
+                <div class="service">
+                    <span class="service-logo"><span class="mono-logo logo-mikrotik" style="--brand:var(--ink)"></span></span>
+                    <div>
+                        <h3>MikroTik RouterOS</h3>
+                        <p data-i18n="net.mikrotik">RouterOS configuration: routing, firewall, NAT, VLANs and BGP sessions.</p>
+                    </div>
                 </div>
-                <div class="unit">
-                    <span class="ok">●</span>
-                    <span class="unit-logo"><span class="mono-logo logo-cisco" style="--brand:#1BA0D7"></span></span>
-                    <span class="unit-name">cisco-ios.service</span>
-                    <span class="unit-state">active running</span>
-                    <span class="unit-desc" data-i18n="net.cisco">Cisco IOS switches and routers: VLANs, trunks, routing and CLI administration.</span>
+                <div class="service">
+                    <span class="service-logo"><span class="mono-logo logo-cisco" style="--brand:#1BA0D7"></span></span>
+                    <div>
+                        <h3>Cisco IOS</h3>
+                        <p data-i18n="net.cisco">Cisco IOS switches and routers: VLANs, trunks, routing and CLI administration.</p>
+                    </div>
                 </div>
-                <div class="unit">
-                    <span class="ok">●</span>
-                    <span class="unit-logo"><span class="mono-logo logo-proxmox" style="--brand:#E57000"></span></span>
-                    <span class="unit-name">pve-cluster.service</span>
-                    <span class="unit-state">active running</span>
-                    <span class="unit-desc" data-i18n="net.proxmox">Three-node Proxmox VE cluster: VMs, LXC containers, storage, backups and automation through the Proxmox API.</span>
+                <div class="service">
+                    <span class="service-logo"><span class="mono-logo logo-proxmox" style="--brand:#E57000"></span></span>
+                    <div>
+                        <h3>Proxmox VE</h3>
+                        <p data-i18n="net.proxmox">Three-node Proxmox VE cluster: VMs, LXC containers, storage, backups and automation through the Proxmox API.</p>
+                    </div>
                 </div>
-                <div class="unit">
-                    <span class="ok">●</span>
-                    <span class="unit-logo glyph">DNS</span>
-                    <span class="unit-name">technitium-dns.service</span>
-                    <span class="unit-state">active running</span>
-                    <span class="unit-desc" data-i18n="net.dns">Technitium DNS cluster: authoritative servers for my domains with DNSSEC, recursive no-log resolvers, internal zones.</span>
+                <div class="service">
+                    <span class="service-logo"><span class="txt-logo">DNS</span></span>
+                    <div>
+                        <h3>Technitium DNS</h3>
+                        <p data-i18n="net.dns">Technitium DNS cluster: authoritative servers for my domains with DNSSEC, recursive no-log resolvers, internal zones.</p>
+                    </div>
                 </div>
-                <div class="unit">
-                    <span class="ok">●</span>
-                    <span class="unit-logo"><img src="assets/img/logos/nginx.svg" alt=""></span>
-                    <span class="unit-name">zoraxy.service</span>
-                    <span class="unit-state">active running</span>
-                    <span class="unit-desc" data-i18n="net.proxy">Reverse proxies (Zoraxy, Nginx) that centralize Let’s Encrypt certificates and expose my services over HTTPS.</span>
+                <div class="service">
+                    <span class="service-logo"><img src="assets/img/logos/nginx.svg" alt=""></span>
+                    <div>
+                        <h3>Reverse proxy</h3>
+                        <p data-i18n="net.proxy">Reverse proxies (Zoraxy, Nginx) that centralize Let’s Encrypt certificates and expose my services over HTTPS.</p>
+                    </div>
                 </div>
-                <div class="unit">
-                    <span class="ok">●</span>
-                    <span class="unit-logo glyph">BGP</span>
-                    <span class="unit-name">bird.service</span>
-                    <span class="unit-state">active running</span>
-                    <span class="unit-desc" data-i18n="net.routing">Autonomous system, peering, prefixes and route announcements on DN42.</span>
+                <div class="service">
+                    <span class="service-logo"><span class="txt-logo">BGP</span></span>
+                    <div>
+                        <h3 data-i18n="net.routingTitle">BGP routing</h3>
+                        <p data-i18n="net.routing">Autonomous system, peering, prefixes and route announcements on DN42.</p>
+                    </div>
                 </div>
-                <div class="unit">
-                    <span class="ok">●</span>
-                    <span class="unit-logo"><span class="mono-logo logo-wireguard" style="--brand:var(--text)"></span></span>
-                    <span class="unit-name">wireguard.service</span>
-                    <span class="unit-state">active running</span>
-                    <span class="unit-desc" data-i18n="net.vpn">WireGuard VPNs (wg-easy, RouterOS) in split tunnel, and site-to-site tunnels.</span>
+                <div class="service">
+                    <span class="service-logo"><span class="mono-logo logo-wireguard" style="--brand:var(--ink)"></span></span>
+                    <div>
+                        <h3>WireGuard VPN</h3>
+                        <p data-i18n="net.vpn">WireGuard VPNs (wg-easy, RouterOS) in split tunnel, and site-to-site tunnels.</p>
+                    </div>
                 </div>
-                <div class="unit">
-                    <span class="ok">●</span>
-                    <span class="unit-logo"><img src="assets/img/logos/grafana.svg" alt=""></span>
-                    <span class="unit-name">zabbix-server.service</span>
-                    <span class="unit-state">active running</span>
-                    <span class="unit-desc" data-i18n="net.monitor">Monitoring with Zabbix and Grafana, and a public status page.</span>
+                <div class="service">
+                    <span class="service-logo"><img src="assets/img/logos/grafana.svg" alt=""></span>
+                    <div>
+                        <h3 data-i18n="net.monitorTitle">Monitoring</h3>
+                        <p data-i18n="net.monitor">Monitoring with Zabbix and Grafana, and a public status page.</p>
+                    </div>
                 </div>
-                <div class="unit">
-                    <span class="ok">●</span>
-                    <span class="unit-logo glyph">IPA</span>
-                    <span class="unit-name">ipa.service</span>
-                    <span class="unit-state">active running</span>
-                    <span class="unit-desc" data-i18n="net.ipa">FreeIPA (LDAP + Kerberos) on AlmaLinux and a Gitolite git server, for a 42-style lab at home.</span>
+                <div class="service">
+                    <span class="service-logo"><span class="txt-logo">IPA</span></span>
+                    <div>
+                        <h3 data-i18n="net.ipaTitle">Identity &amp; Git</h3>
+                        <p data-i18n="net.ipa">FreeIPA (LDAP + Kerberos) on AlmaLinux and a Gitolite git server, for a 42-style lab at home.</p>
+                    </div>
                 </div>
-                <div class="unit">
-                    <span class="ok">●</span>
-                    <span class="unit-logo"><span class="mono-logo logo-openmediavault" style="--brand:#5DACDF"></span></span>
-                    <span class="unit-name">omv-nas.service</span>
-                    <span class="unit-state">active running</span>
-                    <span class="unit-desc" data-i18n="net.nas">NAS on OpenMediaVault: SMB shares and LACP link aggregation.</span>
+                <div class="service">
+                    <span class="service-logo"><span class="mono-logo logo-openmediavault" style="--brand:#5DACDF"></span></span>
+                    <div>
+                        <h3 data-i18n="net.nasTitle">Storage</h3>
+                        <p data-i18n="net.nas">NAS on OpenMediaVault: SMB shares and LACP link aggregation.</p>
+                    </div>
                 </div>
-                <div class="unit">
-                    <span class="ok">●</span>
-                    <span class="unit-logo"><span class="mono-logo logo-jellyfin" style="--brand:#AA5CC3"></span></span>
-                    <span class="unit-name">selfhosted.target</span>
-                    <span class="unit-state">active running</span>
-                    <span class="unit-desc" data-i18n="net.selfhosted">Self-hosted services: Jellyfin, mail server, Coder (cloud dev environments).</span>
+                <div class="service">
+                    <span class="service-logo"><span class="mono-logo logo-jellyfin" style="--brand:#AA5CC3"></span></span>
+                    <div>
+                        <h3 data-i18n="net.selfhostedTitle">Self-hosting</h3>
+                        <p data-i18n="net.selfhosted">Self-hosted services: Jellyfin, mail server, Coder (cloud dev environments).</p>
+                    </div>
                 </div>
-                <div class="unit">
-                    <span class="ok">●</span>
-                    <span class="unit-logo"><img src="assets/img/logos/debian.svg" alt=""></span>
-                    <span class="unit-name">debootstrap.service</span>
-                    <span class="unit-state">active running</span>
-                    <span class="unit-desc" data-i18n="net.iso">Custom Debian images built with debootstrap, to deploy preconfigured servers.</span>
+                <div class="service">
+                    <span class="service-logo"><img src="assets/img/logos/debian.svg" alt=""></span>
+                    <div>
+                        <h3 data-i18n="net.isoTitle">Debian images</h3>
+                        <p data-i18n="net.iso">Custom Debian images built with debootstrap, to deploy preconfigured servers.</p>
+                    </div>
                 </div>
             </div>
         </section>
 
         <!-- ============ SKILLS ============ -->
-        <section id="skills" class="block">
-            <p class="cmd"><span class="ps1"><b>zerbaib</b>@portfolio:<i>~</i>$</span> tree ~/skills</p>
-            <h2 class="comment" data-i18n="skills.title">Skills</h2>
-            <p class="out dim" data-i18n="skills.sub">The languages, systems and tools I use every day.</p>
+        <section id="skills" class="section">
+            <header class="section-head">
+                <p class="section-num">III</p>
+                <h2 data-i18n="skills.title">Skills</h2>
+                <p class="section-sub" data-i18n="skills.sub">The languages, systems and tools I use every day.</p>
+                <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+            </header>
 
-            <div class="skill-group">
-                <p class="dir">├── <span data-i18n="skills.lang">languages</span>/</p>
-                <ul class="ls">
-                    <li><img src="assets/img/logos/python.svg" alt="">python</li>
-                    <li><span class="mono-logo logo-rust" style="--brand:#CE422B"></span>rust</li>
-                    <li><img src="assets/img/logos/cplusplus.svg" alt="">c++ (arduino)</li>
-                    <li><img src="assets/img/logos/html5.svg" alt="">html5</li>
-                    <li><img src="assets/img/logos/css3.svg" alt="">css3</li>
-                    <li><img src="assets/img/logos/bash.svg" alt="">bash</li>
-                    <li><span class="txt-logo">sql</span>sql</li>
+            <div class="skill-row">
+                <h3 class="skill-label" data-i18n="skills.lang">Languages</h3>
+                <ul class="chips">
+                    <li><img src="assets/img/logos/python.svg" alt=""><span>Python</span></li>
+                    <li><span class="mono-logo logo-rust" style="--brand:#CE422B"></span><span>Rust</span></li>
+                    <li><img src="assets/img/logos/cplusplus.svg" alt=""><span>C++ (Arduino)</span></li>
+                    <li><img src="assets/img/logos/html5.svg" alt=""><span>HTML5</span></li>
+                    <li><img src="assets/img/logos/css3.svg" alt=""><span>CSS3</span></li>
+                    <li><img src="assets/img/logos/bash.svg" alt=""><span>Bash</span></li>
+                    <li><span class="txt-logo">SQL</span><span>SQL</span></li>
+                </ul>
+            </div>
+            <div class="skill-row">
+                <h3 class="skill-label" data-i18n="skills.frameworks">Frameworks &amp; libraries</h3>
+                <ul class="chips">
+                    <li><img src="assets/img/logos/nodejs.svg" alt=""><span>Node.js</span></li>
+                    <li><span class="mono-logo logo-express" style="--brand:var(--ink)"></span><span>Express</span></li>
+                    <li><span class="mono-logo logo-discord" style="--brand:#5865F2"></span><span>discord.js</span></li>
+                    <li><span class="mono-logo logo-discord" style="--brand:#5865F2"></span><span>disnake</span></li>
+                    <li><img src="assets/img/logos/django.svg" alt=""><span>Django</span></li>
+                    <li><img src="assets/img/logos/tauri.svg" alt=""><span>Tauri</span></li>
+                    <li><span class="txt-logo">RAT</span><span>ratatui</span></li>
+                    <li><img src="assets/img/logos/qt.svg" alt=""><span>PyQt5</span></li>
+                    <li><img src="assets/img/logos/bootstrap.svg" alt=""><span>Bootstrap</span></li>
+                </ul>
+            </div>
+            <div class="skill-row">
+                <h3 class="skill-label" data-i18n="skills.os">Operating systems</h3>
+                <ul class="chips">
+                    <li><img src="assets/img/logos/linux.svg" alt=""><span>Linux</span></li>
+                    <li><img src="assets/img/logos/debian.svg" alt=""><span>Debian</span></li>
+                    <li><img src="assets/img/logos/ubuntu.svg" alt=""><span>Ubuntu</span></li>
+                    <li><span class="mono-logo logo-almalinux" style="--brand:var(--ink)"></span><span>AlmaLinux</span></li>
+                    <li><span class="mono-logo logo-mikrotik" style="--brand:var(--ink)"></span><span>RouterOS</span></li>
+                    <li><span class="mono-logo logo-proxmox" style="--brand:#E57000"></span><span>Proxmox VE</span></li>
+                    <li><img src="assets/img/logos/windows11.svg" alt=""><span>Windows</span></li>
+                    <li><img src="assets/img/logos/android.svg" alt=""><span>Android</span></li>
+                </ul>
+            </div>
+            <div class="skill-row">
+                <h3 class="skill-label" data-i18n="skills.tools">Tools, servers &amp; databases</h3>
+                <ul class="chips">
+                    <li><img src="assets/img/logos/git.svg" alt=""><span>Git</span></li>
+                    <li><img src="assets/img/logos/githubactions.svg" alt=""><span>GitHub Actions</span></li>
+                    <li><img src="assets/img/logos/docker.svg" alt=""><span>Docker</span></li>
+                    <li><img src="assets/img/logos/nginx.svg" alt=""><span>Nginx</span></li>
+                    <li><span class="mono-logo logo-wireguard" style="--brand:var(--ink)"></span><span>WireGuard</span></li>
+                    <li><span class="mono-logo logo-pterodactyl" style="--brand:#10539F"></span><span>Pterodactyl</span></li>
+                    <li><span class="txt-logo">TEC</span><span>Technitium</span></li>
+                    <li><span class="txt-logo">ZOR</span><span>Zoraxy</span></li>
+                    <li><span class="mono-logo logo-letsencrypt" style="--brand:#2C7ACC"></span><span>Let’s Encrypt</span></li>
+                    <li><span class="mono-logo logo-cloudflare" style="--brand:#F38020"></span><span>Cloudflare</span></li>
+                    <li><span class="txt-logo">ZAB</span><span>Zabbix</span></li>
+                    <li><img src="assets/img/logos/grafana.svg" alt=""><span>Grafana</span></li>
+                    <li><span class="txt-logo">IPA</span><span>FreeIPA</span></li>
+                    <li><span class="txt-logo">GIT</span><span>Gitolite</span></li>
+                    <li><span class="mono-logo logo-openmediavault" style="--brand:#5DACDF"></span><span>OpenMediaVault</span></li>
+                    <li><span class="mono-logo logo-jellyfin" style="--brand:#AA5CC3"></span><span>Jellyfin</span></li>
+                    <li><span class="txt-logo">UFW</span><span>UFW</span></li>
+                    <li><img src="assets/img/logos/mariadb.svg" alt=""><span>MariaDB</span></li>
+                    <li><img src="assets/img/logos/mysql.svg" alt=""><span>MySQL</span></li>
+                    <li><img src="assets/img/logos/sqlite.svg" alt=""><span>SQLite</span></li>
+                    <li><span class="txt-logo">APT</span><span>Signed APT repository</span></li>
+                    <li><img src="assets/img/logos/vscode.svg" alt=""><span>VS Code</span></li>
+                    <li><img src="assets/img/logos/pycharm.svg" alt=""><span>PyCharm</span></li>
+                    <li><span class="mono-logo logo-pypi" style="--brand:#3775A9"></span><span>PyPI</span></li>
+                </ul>
+            </div>
+            <div class="skill-row">
+                <h3 class="skill-label" data-i18n="skills.hardware">Hardware</h3>
+                <ul class="chips">
+                    <li><img src="assets/img/logos/arduino.svg" alt=""><span>Arduino</span></li>
+                    <li><img src="assets/img/logos/raspberrypi.svg" alt=""><span>Raspberry Pi 4</span></li>
+                </ul>
+            </div>
+            <div class="skill-row">
+                <h3 class="skill-label" data-i18n="skills.learning">Currently learning</h3>
+                <ul class="chips chips-dim">
+                    <li><img src="assets/img/logos/asm.svg" alt=""><span>Assembly</span></li>
+                    <li><img src="assets/img/logos/c.svg" alt=""><span>C</span></li>
+                    <li><img src="assets/img/logos/javascript.svg" alt=""><span>JavaScript</span></li>
                 </ul>
             </div>
 
-            <div class="skill-group">
-                <p class="dir">├── <span data-i18n="skills.frameworks">frameworks-libraries</span>/</p>
-                <ul class="ls">
-                    <li><img src="assets/img/logos/nodejs.svg" alt="">node.js</li>
-                    <li><span class="mono-logo logo-express" style="--brand:var(--text)"></span>express</li>
-                    <li><span class="mono-logo logo-discord" style="--brand:#5865F2"></span>discord.js</li>
-                    <li><span class="mono-logo logo-discord" style="--brand:#5865F2"></span>disnake</li>
-                    <li><img src="assets/img/logos/django.svg" alt="">django</li>
-                    <li><img src="assets/img/logos/tauri.svg" alt="">tauri</li>
-                    <li><span class="txt-logo">rat</span>ratatui</li>
-                    <li><img src="assets/img/logos/qt.svg" alt="">pyqt5</li>
-                    <li><img src="assets/img/logos/bootstrap.svg" alt="">bootstrap</li>
-                </ul>
-            </div>
-
-            <div class="skill-group">
-                <p class="dir">├── <span data-i18n="skills.os">operating-systems</span>/</p>
-                <ul class="ls">
-                    <li><img src="assets/img/logos/linux.svg" alt="">linux</li>
-                    <li><img src="assets/img/logos/debian.svg" alt="">debian</li>
-                    <li><img src="assets/img/logos/ubuntu.svg" alt="">ubuntu</li>
-                    <li><span class="mono-logo logo-almalinux" style="--brand:var(--text)"></span>almalinux</li>
-                    <li><span class="mono-logo logo-mikrotik" style="--brand:var(--text)"></span>routeros</li>
-                    <li><span class="mono-logo logo-proxmox" style="--brand:#E57000"></span>proxmox-ve</li>
-                    <li><img src="assets/img/logos/windows11.svg" alt="">windows</li>
-                    <li><img src="assets/img/logos/android.svg" alt="">android</li>
-                </ul>
-            </div>
-
-            <div class="skill-group">
-                <p class="dir">├── <span data-i18n="skills.tools">tools-servers-databases</span>/</p>
-                <ul class="ls">
-                    <li><img src="assets/img/logos/git.svg" alt="">git</li>
-                    <li><img src="assets/img/logos/githubactions.svg" alt="">github-actions</li>
-                    <li><img src="assets/img/logos/docker.svg" alt="">docker</li>
-                    <li><img src="assets/img/logos/nginx.svg" alt="">nginx</li>
-                    <li><span class="mono-logo logo-wireguard" style="--brand:var(--text)"></span>wireguard</li>
-                    <li><span class="mono-logo logo-pterodactyl" style="--brand:#10539F"></span>pterodactyl</li>
-                    <li><span class="txt-logo">tec</span>technitium</li>
-                    <li><span class="txt-logo">zor</span>zoraxy</li>
-                    <li><span class="mono-logo logo-letsencrypt" style="--brand:#2C7ACC"></span>lets-encrypt</li>
-                    <li><span class="mono-logo logo-cloudflare" style="--brand:#F38020"></span>cloudflare</li>
-                    <li><span class="txt-logo">zab</span>zabbix</li>
-                    <li><img src="assets/img/logos/grafana.svg" alt="">grafana</li>
-                    <li><span class="txt-logo">fre</span>freeipa</li>
-                    <li><span class="txt-logo">git</span>gitolite</li>
-                    <li><span class="mono-logo logo-openmediavault" style="--brand:#5DACDF"></span>openmediavault</li>
-                    <li><span class="mono-logo logo-jellyfin" style="--brand:#AA5CC3"></span>jellyfin</li>
-                    <li><span class="txt-logo">ufw</span>ufw</li>
-                    <li><img src="assets/img/logos/mariadb.svg" alt="">mariadb</li>
-                    <li><img src="assets/img/logos/mysql.svg" alt="">mysql</li>
-                    <li><img src="assets/img/logos/sqlite.svg" alt="">sqlite</li>
-                    <li><span class="txt-logo">apt</span>apt-repo (gpg)</li>
-                    <li><img src="assets/img/logos/vscode.svg" alt="">vscode</li>
-                    <li><img src="assets/img/logos/pycharm.svg" alt="">pycharm</li>
-                    <li><span class="mono-logo logo-pypi" style="--brand:#3775A9"></span>pypi</li>
-                </ul>
-            </div>
-
-            <div class="skill-group">
-                <p class="dir">├── <span data-i18n="skills.hardware">hardware</span>/</p>
-                <ul class="ls">
-                    <li><img src="assets/img/logos/arduino.svg" alt="">arduino</li>
-                    <li><img src="assets/img/logos/raspberrypi.svg" alt="">raspberry-pi-4</li>
-                </ul>
-            </div>
-
-            <div class="skill-group">
-                <p class="dir">└── <span data-i18n="skills.learning">currently-learning</span>/</p>
-                <ul class="ls ls-dim">
-                    <li><img src="assets/img/logos/asm.svg" alt="">asm</li>
-                    <li><img src="assets/img/logos/c.svg" alt="">c</li>
-                    <li><img src="assets/img/logos/javascript.svg" alt="">javascript</li>
-                </ul>
-            </div>
-
-            <p class="cmd"><span class="ps1"><b>zerbaib</b>@portfolio:<i>~</i>$</span> pip list --mine</p>
-            <p class="out dim" data-i18n="skills.libs">Python libraries I master</p>
-            <div class="pip">
-                <div class="pip-row pip-head"><span>Package</span><span>Usage</span></div>
-                <div class="pip-row pip-main"><span><span class="mono-logo logo-discord" style="--brand:#5865F2"></span>disnake</span><span data-i18n="lib.disnake">Discord bots: slash commands, cogs, events, embeds, views.</span></div>
-                <div class="pip-row"><span>requests</span><span data-i18n="lib.requests">HTTP clients and REST API wrappers (Volta.py).</span></div>
-                <div class="pip-row"><span>aiohttp</span><span data-i18n="lib.aiohttp">Asynchronous HTTP for bots and API clients.</span></div>
-                <div class="pip-row"><span>mysql-connector</span><span data-i18n="lib.mysql">MariaDB / MySQL access from my bots.</span></div>
-                <div class="pip-row"><span>Pillow</span><span data-i18n="lib.pillow">Image generation and manipulation (rank cards…).</span></div>
-                <div class="pip-row"><span>py-dactyl</span><span data-i18n="lib.dactyl">Pterodactyl panel API, to manage game servers from Discord.</span></div>
-                <div class="pip-row"><span>revolt.py</span><span data-i18n="lib.revolt">Bots for the Revolt chat platform.</span></div>
-                <div class="pip-row"><span>PyQt5 / tkinter</span><span data-i18n="lib.tk">Desktop GUI applications.</span></div>
-                <div class="pip-row"><span>pygame</span><span data-i18n="lib.pygame">2D games (Tetris, Snake…).</span></div>
-                <div class="pip-row"><span>tabulate</span><span data-i18n="lib.tabulate">Clean text tables for logs and bot output.</span></div>
-                <div class="pip-row"><span>pytest</span><span data-i18n="lib.pytest">Test suites for my libraries (Volta.py).</span></div>
-                <div class="pip-row"><span>Django</span><span data-i18n="lib.django">Web apps with a database and an admin (wealth tracker).</span></div>
-                <div class="pip-row"><span>python-dotenv</span><span data-i18n="lib.dotenv">Configuration and secrets through .env files.</span></div>
-            </div>
-
-            <p class="cmd"><span class="ps1"><b>zerbaib</b>@portfolio:<i>~</i>$</span> cargo tree --depth 1</p>
-            <p class="out dim" data-i18n="skills.crates">Rust crates I use (Rackline)</p>
-            <div class="pip">
-                <div class="pip-row pip-head"><span>Crate</span><span>Usage</span></div>
-                <div class="pip-row"><span>tokio</span><span data-i18n="crate.tokio">Async runtime for networking and parallel tasks.</span></div>
-                <div class="pip-row"><span>russh / russh-sftp</span><span data-i18n="crate.russh">Built-in SSH client and SFTP transfers.</span></div>
-                <div class="pip-row"><span>sqlx</span><span data-i18n="crate.sqlx">MariaDB access with migrations.</span></div>
-                <div class="pip-row"><span>ratatui</span><span data-i18n="crate.ratatui">Terminal user interfaces.</span></div>
-                <div class="pip-row"><span>tauri</span><span data-i18n="crate.tauri">Desktop app with a web front end (xterm.js).</span></div>
-                <div class="pip-row"><span>argon2 / chacha20poly1305</span><span data-i18n="crate.crypto">Client-side encryption of the vault.</span></div>
-                <div class="pip-row"><span>boringtun / smoltcp</span><span data-i18n="crate.wg">WireGuard tunnel in user space, without root.</span></div>
-            </div>
-
-            <p class="cmd"><span class="ps1"><b>zerbaib</b>@portfolio:<i>~</i>$</span> npm ls --depth=0</p>
-            <p class="out dim" data-i18n="skills.npm">Node.js packages I use (mk8dxtimes.com, dashboards)</p>
-            <div class="pip">
-                <div class="pip-row pip-head"><span>Package</span><span>Usage</span></div>
-                <div class="pip-row"><span>express</span><span data-i18n="npm.express">Web servers and REST APIs.</span></div>
-                <div class="pip-row"><span>discord.js</span><span data-i18n="npm.discordjs">Discord bot to review submitted times.</span></div>
-                <div class="pip-row"><span>better-sqlite3</span><span data-i18n="npm.sqlite">Embedded SQLite database.</span></div>
-                <div class="pip-row"><span>ssh2 / ws / xterm.js</span><span data-i18n="npm.ssh">SSH terminal in the browser over WebSocket.</span></div>
-                <div class="pip-row"><span>chart.js</span><span data-i18n="npm.chart">Monitoring charts.</span></div>
-                <div class="pip-row"><span>multer / sharp</span><span data-i18n="npm.upload">File uploads and image processing.</span></div>
+            <div class="libs">
+                <div class="lib-col">
+                    <h3 class="lib-title" data-i18n="skills.libs">Python libraries</h3>
+                    <p class="lib-sub">pip</p>
+                    <dl class="lib-list">
+                        <div><dt>disnake</dt><dd data-i18n="lib.disnake">Discord bots: slash commands, cogs, events, embeds, views.</dd></div>
+                        <div><dt>requests</dt><dd data-i18n="lib.requests">HTTP clients and REST API wrappers (Volta.py).</dd></div>
+                        <div><dt>aiohttp</dt><dd data-i18n="lib.aiohttp">Asynchronous HTTP for bots and API clients.</dd></div>
+                        <div><dt>mysql-connector</dt><dd data-i18n="lib.mysql">MariaDB / MySQL access from my bots.</dd></div>
+                        <div><dt>Pillow</dt><dd data-i18n="lib.pillow">Image generation and manipulation (rank cards…).</dd></div>
+                        <div><dt>py-dactyl</dt><dd data-i18n="lib.dactyl">Pterodactyl panel API, to manage game servers from Discord.</dd></div>
+                        <div><dt>revolt.py</dt><dd data-i18n="lib.revolt">Bots for the Revolt chat platform.</dd></div>
+                        <div><dt>PyQt5 · tkinter</dt><dd data-i18n="lib.tk">Desktop GUI applications.</dd></div>
+                        <div><dt>pygame</dt><dd data-i18n="lib.pygame">2D games (Tetris, Snake…).</dd></div>
+                        <div><dt>tabulate</dt><dd data-i18n="lib.tabulate">Clean text tables for logs and bot output.</dd></div>
+                        <div><dt>pytest</dt><dd data-i18n="lib.pytest">Test suites for my libraries (Volta.py).</dd></div>
+                        <div><dt>Django</dt><dd data-i18n="lib.django">Web apps with a database and an admin (wealth tracker).</dd></div>
+                        <div><dt>python-dotenv</dt><dd data-i18n="lib.dotenv">Configuration and secrets through .env files.</dd></div>
+                    </dl>
+                </div>
+                <div class="lib-col">
+                    <h3 class="lib-title" data-i18n="skills.crates">Rust crates</h3>
+                    <p class="lib-sub">cargo · Rackline</p>
+                    <dl class="lib-list">
+                        <div><dt>tokio</dt><dd data-i18n="crate.tokio">Async runtime for networking and parallel tasks.</dd></div>
+                        <div><dt>russh · russh-sftp</dt><dd data-i18n="crate.russh">Built-in SSH client and SFTP transfers.</dd></div>
+                        <div><dt>sqlx</dt><dd data-i18n="crate.sqlx">MariaDB access with migrations.</dd></div>
+                        <div><dt>ratatui</dt><dd data-i18n="crate.ratatui">Terminal user interfaces.</dd></div>
+                        <div><dt>tauri</dt><dd data-i18n="crate.tauri">Desktop app with a web front end (xterm.js).</dd></div>
+                        <div><dt>argon2 · chacha20poly1305</dt><dd data-i18n="crate.crypto">Client-side encryption of the vault.</dd></div>
+                        <div><dt>boringtun · smoltcp</dt><dd data-i18n="crate.wg">WireGuard tunnel in user space, without root.</dd></div>
+                    </dl>
+                </div>
+                <div class="lib-col">
+                    <h3 class="lib-title" data-i18n="skills.npm">Node.js packages</h3>
+                    <p class="lib-sub">npm · mk8dxtimes.com, dashboards</p>
+                    <dl class="lib-list">
+                        <div><dt>express</dt><dd data-i18n="npm.express">Web servers and REST APIs.</dd></div>
+                        <div><dt>discord.js</dt><dd data-i18n="npm.discordjs">Discord bot to review submitted times.</dd></div>
+                        <div><dt>better-sqlite3</dt><dd data-i18n="npm.sqlite">Embedded SQLite database.</dd></div>
+                        <div><dt>ssh2 · ws · xterm.js</dt><dd data-i18n="npm.ssh">SSH terminal in the browser over WebSocket.</dd></div>
+                        <div><dt>chart.js</dt><dd data-i18n="npm.chart">Monitoring charts.</dd></div>
+                        <div><dt>multer · sharp</dt><dd data-i18n="npm.upload">File uploads and image processing.</dd></div>
+                    </dl>
+                </div>
             </div>
         </section>
 
         <!-- ============ CONTACT ============ -->
-        <section id="contact" class="block">
-            <p class="cmd"><span class="ps1"><b>zerbaib</b>@portfolio:<i>~</i>$</span> cat ~/contact.txt</p>
-            <h2 class="comment" data-i18n="contact.title">Let's talk</h2>
-            <p class="out dim" data-i18n="contact.sub">A project, a bot, a peering on DN42? Reach out!</p>
-            <div class="contact-list">
-                <a href="mailto:me@zerbaib.fr" class="contact-item">
-                    <span class="ck">email</span>
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
-                    <span class="cv">me@zerbaib.fr</span>
-                </a>
-                <a href="https://discord.gg/ESzHqadj5J" class="contact-item" target="_blank" rel="noopener">
-                    <span class="ck">discord</span>
-                    <span class="mono-logo logo-discord" style="--brand:currentColor"></span>
-                    <span class="cv">@zerbaib <span class="dim">· ID 701805250524217394</span></span>
-                </a>
-                <a href="https://github.com/Zerbaib" class="contact-item" target="_blank" rel="noopener">
-                    <span class="ck">github</span>
-                    <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-                    <span class="cv">github.com/Zerbaib</span>
-                </a>
+        <section id="contact" class="section">
+            <div class="contact">
+                <p class="section-num">IV</p>
+                <h2 data-i18n="contact.title">Let's talk</h2>
+                <p class="section-sub" data-i18n="contact.sub">A project, a bot, a peering on DN42? Reach out!</p>
+                <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+                <div class="contact-list">
+                    <a href="mailto:me@zerbaib.fr" class="contact-item"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg><span>me@zerbaib.fr</span></a>
+                    <a href="https://discord.gg/ESzHqadj5J" class="contact-item" target="_blank" rel="noopener"><span class="mono-logo logo-discord" style="--brand:currentColor"></span><span>Discord · @zerbaib</span></a>
+                    <a href="https://github.com/Zerbaib" class="contact-item" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span>github.com/Zerbaib</span></a>
+                </div>
             </div>
         </section>
-
-        <!-- ============ FOOTER ============ -->
-        <footer class="block footer">
-            <p class="comment-line"># Made with ❤️ by Zerbaib · © 2026</p>
-            <p class="comment-line" data-i18n="footer.legal">This website is hosted on GitHub Pages, and it respects EU and American law.</p>
-            <p class="cmd"><span class="ps1"><b>zerbaib</b>@portfolio:<i>~</i>$</span> <span class="cursor"></span></p>
-        </footer>
     </main>
 
-    <!-- ============ TMUX STATUS BAR (navigation) ============ -->
-    <nav class="statusbar" aria-label="Sections">
-        <span class="sb-session">[zerbaib]</span>
-        <div class="sb-windows" id="sb-windows">
-            <a href="#top" class="active">0:<span>~</span></a>
-            <a href="#projects">1:<span data-i18n="nav.projects">projects</span></a>
-            <a href="#network">2:<span data-i18n="nav.network">network</span></a>
-            <a href="#skills">3:<span data-i18n="nav.skills">skills</span></a>
-            <a href="#contact">4:<span data-i18n="nav.contact">contact</span></a>
-        </div>
-        <span class="sb-right"><span class="sb-host">"zerbaib.fr"</span> <span id="sb-clock">00:00</span></span>
-    </nav>
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="footer-mark"><img src="assets/img/Z_no_bg.png" alt=""></div>
+        <p><strong>Made with ❤️ by Zerbaib | © 2026</strong></p>
+        <p class="footer-legal" data-i18n="footer.legal">This website is hosted on GitHub Pages, and it respects EU and American law.</p>
+    </footer>
 
     <script src="assets/js/main.js"></script>
 </body>
